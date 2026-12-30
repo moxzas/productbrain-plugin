@@ -14,9 +14,9 @@ Two modes, one file:
 | Mode | Plan of record | Needs |
 |---|---|---|
 | **A** | `PLAN.md` at the repository root | nothing, no account |
-| **B** | a [ProductBrain](https://productbrain.com) project, with `PLAN.md` as a local mirror (`scripts/pb-plan.mjs pull` / `push`) | `PRODUCTBRAIN_API_KEY` (the free tier includes the API) |
+| **B** | a [ProductBrain](https://productbrain.com/?utm_source=github&utm_medium=referral&utm_campaign=productbrain-plugin) project, with `PLAN.md` as a local mirror (`scripts/pb-plan.mjs pull` / `push`) | `PRODUCTBRAIN_API_KEY` (the free tier includes the API) |
 
-If there is no plan, the skill **bootstraps one from the repository**: the same recipe that reconstructed the public example plans for [Ghost, Plausible and Immich](https://productbrain.com/plans) from a cold start.
+If there is no plan, the skill **bootstraps one from the repository**: the same recipe that reconstructed the public example plans for [Ghost, Plausible and Immich](https://productbrain.com/plans?utm_source=github&utm_medium=referral&utm_campaign=productbrain-plugin) from a cold start.
 
 ## Install
 

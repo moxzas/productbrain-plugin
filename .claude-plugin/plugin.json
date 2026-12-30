@@ -5,7 +5,7 @@
   "description": "Read the product plan before coding and write the job back when it ships. Keeps a four-layer plan (goals, needs, bets, jobs) as PLAN.md in the repo, or synced with ProductBrain over the API, so an agent that starts every session cold has the why to read first. Bootstraps a plan from the repository when none exists.",
   "author": {
     "name": "ProductBrain",
-    "url": "https://productbrain.com"
+    "url": "https://productbrain.com/?utm_source=claude-plugin&utm_medium=referral&utm_campaign=productbrain-plugin"
   },
   "homepage": "https://github.com/moxzas/productbrain-plugin",
   "repository": "https://github.com/moxzas/productbrain-plugin",
@@ -20,7 +20,7 @@
     "agents"
   ],
   "documentationUrl": "https://docs.productbrain.com",
-  "supportUrl": "https://productbrain.com",
+  "supportUrl": "https://productbrain.com/?utm_source=claude-plugin&utm_medium=referral&utm_campaign=productbrain-plugin",
   "privacyPolicyUrl": "https://productbrain.com/privacy",
   "termsOfServiceUrl": "https://productbrain.com/terms",
   "userConfig": {
